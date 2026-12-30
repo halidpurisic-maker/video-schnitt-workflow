@@ -34,4 +34,19 @@ _(noch offen)_
 - ffmpeg: Schnitt, Format, Musik, Lautstärke
 - faster-whisper (Modell `small`, Deutsch): Untertitel
 - auto-editor: Stille rausschneiden
-- Einrichtung in neuer Sitzung: `pip install faster-whisper auto-editor`
+- Einrichtung in einer Cloud-Sitzung (Linux): `pip install faster-whisper auto-editor` (ffmpeg ist meist schon da)
+- Einrichtung lokal auf meinem Windows-PC: `winget install Gyan.FFmpeg` und `winget install Python.Python.3.12`,
+  danach in einem neuen Terminal `pip install faster-whisper auto-editor`. Vorher prüfen, was schon installiert ist.
+
+## Bisher geklärt (Stand aus der ersten Sitzung)
+- Ich spreche Deutsch, locker, mit „du“. Ich bin kein Technik-Profi: Schritte bitte einfach und einzeln erklären.
+- Ich habe Windows und die Claude-Desktop-App. Bei einem neuen Projekt kann ich „Lokal“ auswählen.
+  Am liebsten arbeiten wir **lokal**, damit Claude direkt an meine Videos im Ordner kommt.
+- Videos und Audio kommen **nicht** ins Repository (siehe `.gitignore`), nur dieser Leitfaden und Skripte.
+- Das Repository ist öffentlich: nichts Privates hier reinschreiben.
+- Soundeffekte/Musik kostenlos, z. B. Pixabay (ohne Namensnennung), Freesound (Lizenz prüfen), YouTube Audio Library.
+  Ich lege sie in den Ordner `sounds/`.
+- Plan: Ich schicke 1–2 Beispielvideos, die mir gefallen, und sage, was mir daran gefällt.
+  Claude trägt das oben in diesen Leitfaden ein. Danach schneiden wir das erste Video.
+- Noch offen: Art der Videos, Plattform und Format (siehe oben).
+- Nach jedem Video: Claude fragt, was gut war und was nicht, und ergänzt diese Datei (dann committen und pushen).
