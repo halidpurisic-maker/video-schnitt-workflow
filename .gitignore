@@ -1,0 +1,14 @@
+# Videos und Exporte nicht ins Repository (zu groß)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.m4a
+export/
+rohmaterial/
+
+# Geheimnisse
+.env
